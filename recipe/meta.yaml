@@ -1,5 +1,5 @@
 {% set name = "foundry-platform-sdk" %}
-{% set version = "1.114.0" %}
+{% set version = "1.115.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 380d9f125e60d1d3c698a7d71c254531752706e1e7e18034b67a0680c46a273e
+  sha256: 1dd280bfb3b452601367fe3008e97d7488312145e817f7af9ee824ffb22ce321
 
 build:
   entry_points:
